@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data
+data/
+*.csv
+*.parquet
+*.db
+
+# Environment
+.env
+venv/
+env/
